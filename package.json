@@ -1,0 +1,24 @@
+{
+  "name": "analytics-builder",
+  "version": "1.0.0",
+  "description": "Claude Code skill: scan any project and build a tailored analytics backend with SDK, storage, API, and dashboard",
+  "keywords": ["claude-code", "claude-skill", "analytics", "dashboard", "monitoring"],
+  "homepage": "https://github.com/baiyue11111/analytics-builder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baiyue11111/analytics-builder.git"
+  },
+  "license": "MIT",
+  "bin": {
+    "analytics-builder": "./bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "references/",
+    "scripts/"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
