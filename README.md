@@ -4,11 +4,19 @@ A Claude Code skill that scans any project and builds the most suitable analytic
 
 ## Install
 
+**推荐方式（via skills CLI）：**
+
+```bash
+npx skills add baiyue11111/analytics-builder
+```
+
+**备用方式（直接安装）：**
+
 ```bash
 npx analytics-builder
 ```
 
-This copies the skill into `~/.claude/skills/analytics-builder/`. Restart Claude Code to activate.
+两种方式都会将 skill 安装到 `~/.claude/skills/analytics-builder/`，重启 Claude Code 后生效。
 
 ## Uninstall
 
